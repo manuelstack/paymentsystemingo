@@ -1,0 +1,31 @@
+# Payment System in Go
+
+A simple payment system implemented in Go.
+
+## Features
+
+- Supports basic payment status transitions
+- Statuses include:
+  - `pending`
+  - `authorized`
+  - `captured`
+  - `refunded`
+
+## Project Structure
+
+- `main.go` - application entry point
+- `handlers/` - payment request handling logic
+- `models/` - payment data models
+- `storage/` - storage and persistence layer
+
+## Getting Started
+
+1. Install Go (1.20+ recommended)
+2. Run the application:
+   ```bash
+   go run main.go
+   ```
+
+## Notes
+
+This project is a simple demonstration of payment state handling in Go.
